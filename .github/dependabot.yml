@@ -18,16 +18,12 @@ updates:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
     multi-ecosystem-group: app-dependencies
-    labels:
-      - dependencies
 
   - package-ecosystem: uv
     directory: "/"
     patterns:
       - "*"
     multi-ecosystem-group: app-dependencies
-    labels:
-      - dependencies
 
   - package-ecosystem: github-actions
     directory: "/"
@@ -36,5 +32,3 @@ updates:
       day: monday
       time: "09:00"
       timezone: Europe/Rome
-    labels:
-      - dependencies
