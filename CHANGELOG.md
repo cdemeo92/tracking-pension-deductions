@@ -1,3 +1,12 @@
+# [1.1.0](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.0.4...v1.1.0) (2026-12-14)
+
+
+### Features
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([a58d4b8](https://github.com/cdemeo92/tracking-pension-deductions/commit/a58d4b8b308407867e92b9fdbe5088d727fc2ea9))
+* **deps-dev:** bump the app-dependencies group with 3 updates ([df44667](https://github.com/cdemeo92/tracking-pension-deductions/commit/df4466790175d871980cac14cb1275b4d4e20fcf))
+* **deps:** update pdfplumber, @types/node, typescript-eslint, vite, vitest ([1dbce77](https://github.com/cdemeo92/tracking-pension-deductions/commit/1dbce777bab2c370b04459cf73a1015c912f77a3))
+
 ## [1.0.4](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.0.3...v1.0.4) (2026-11-02)
 
 
