@@ -1,3 +1,9 @@
+# [1.2.0](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.1.0...v1.2.0) (2026-12-22)
+
+### Features
+
+* **deps-dev:** bump ruff ([02fe76b](https://github.com/cdemeo92/tracking-pension-deductions/commit/02fe76b7e4c90d592e82c250e03c3c2fe72938a0))
+
 # [1.1.0](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.0.4...v1.1.0) (2026-12-14)
 
 
