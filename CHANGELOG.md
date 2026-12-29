@@ -1,3 +1,9 @@
+# [1.3.0](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.2.0...v1.3.0) (2026-12-29)
+
+### Features
+
+* **deps-dev:** bump the app-dependencies group with 6 updates ([#14](https://github.com/cdemeo92/tracking-pension-deductions/issues/14)) ([8e8e915](https://github.com/cdemeo92/tracking-pension-deductions/commit/8e8e915d83240d985ca8389a9d3d36132020ca9e))
+
 # [1.2.0](https://github.com/cdemeo92/tracking-pension-deductions/compare/v1.1.0...v1.2.0) (2026-12-22)
 
 ### Features
